@@ -53,11 +53,11 @@ Before all the automation my world was CrowdStrike, Okta, SIEM tuning, IAM, and 
 
 # Blog posts
 <!-- BLOG-POST-LIST:START -->
-- [My demo page was beautiful. It just wasn&#39;t true anymore.](https://projectpattie.com/blog/my-demo-page-was-beautiful/)
-- [One tile down: Música is on the internet](https://projectpattie.com/blog/one-tile-down-musica-is-on-the-internet/)
-- [Flux Runs My Cluster. Who&#39;s Watching My DNS?](https://projectpattie.com/blog/flux-runs-my-cluster-whos-watching-my-dns/)
-- [The tracker I built for the KubeCraft winter sprint. one file, ten themes, yours to take.](https://projectpattie.com/blog/the-tracker-i-built-for-the-kubecraft-winter-sprint/)
-- [Can a Bot Keep My Homelab Up to Date Without Breaking It?](https://projectpattie.com/blog/automated-image-updates-with-renovate/)
+- [Jellyfin Was Fine. I Was the One Throwing Errors.](https://projectpattie.com/blog/jellyfin-on-k3s/)
+- [Jellyfin Part 2: I Built a Media Server and Forgot the Media](https://projectpattie.com/blog/jellyfin-part-2-adding-media/)
+- [Getting my Tutor personas ready for the cluster](https://projectpattie.com/blog/tutor-personas-configmap-and-job/)
+- [I finally said oi to carioca](https://projectpattie.com/blog/tutor-personas-flux/)
+- [Writing the rules for my Tutor personas](https://projectpattie.com/blog/writing-my-tutor-personas/)
 <!-- BLOG-POST-LIST:END -->
 
 
