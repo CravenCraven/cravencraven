@@ -53,11 +53,11 @@ Before all the automation my world was CrowdStrike, Okta, SIEM tuning, IAM, and 
 
 # Blog posts
 <!-- BLOG-POST-LIST:START -->
+- [Prometheus Was Running. Why Wasn&#39;t It Watching Anything?](https://projectpattie.com/blog/prometheus-was-running-why-wasnt-it-watching-anything/)
 - [Jellyfin Was Fine. I Was the One Throwing Errors.](https://projectpattie.com/blog/jellyfin-on-k3s/)
 - [Jellyfin Part 2: I Built a Media Server and Forgot the Media](https://projectpattie.com/blog/jellyfin-part-2-adding-media/)
 - [Getting my Tutor personas ready for the cluster](https://projectpattie.com/blog/tutor-personas-configmap-and-job/)
 - [I finally said oi to carioca](https://projectpattie.com/blog/tutor-personas-flux/)
-- [Writing the rules for my Tutor personas](https://projectpattie.com/blog/writing-my-tutor-personas/)
 <!-- BLOG-POST-LIST:END -->
 
 
