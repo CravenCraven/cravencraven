@@ -53,11 +53,11 @@ Before all the automation my world was CrowdStrike, Okta, SIEM tuning, IAM, and 
 
 # Blog posts
 <!-- BLOG-POST-LIST:START -->
+- [Fourteen readings and a birthday song](https://projectpattie.com/blog/fourteen-readings-and-a-birthday-song/)
+- [Four lessons before Lição 1](https://projectpattie.com/blog/four-lessons-before-licao-1/)
+- [Pulling 30 lessons out of a Portuguese textbook](https://projectpattie.com/blog/pulling-30-lessons-out-of-an-epub/)
 - [One Dead Port-Forward Took Down My Whole Status API](https://projectpattie.com/blog/one-dead-port-forward-took-down-my-status-api/)
 - [My Status Page Needed 21 Numbers. Finding Them Took Four Detours.](https://projectpattie.com/blog/my-status-page-needed-21-numbers/)
-- [Prometheus Was Running. Why Wasn&#39;t It Watching Anything?](https://projectpattie.com/blog/prometheus-was-running-why-wasnt-it-watching-anything/)
-- [Jellyfin Was Fine. I Was the One Throwing Errors.](https://projectpattie.com/blog/jellyfin-on-k3s/)
-- [Jellyfin Part 2: I Built a Media Server and Forgot the Media](https://projectpattie.com/blog/jellyfin-part-2-adding-media/)
 <!-- BLOG-POST-LIST:END -->
 
 
