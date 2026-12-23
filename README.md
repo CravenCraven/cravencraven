@@ -55,9 +55,9 @@ Before all the automation my world was CrowdStrike, Okta, SIEM tuning, IAM, and 
 <!-- BLOG-POST-LIST:START -->
 - [Fourteen readings and a birthday song](https://projectpattie.com/blog/fourteen-readings-and-a-birthday-song/)
 - [Four lessons before Lição 1](https://projectpattie.com/blog/four-lessons-before-licao-1/)
+- [I Found Out I Deployed the Wrong Version](https://projectpattie.com/blog/i-found-out-i-deployed-the-wrong-version/)
+- [My Status Page Broke and Still Looked Perfect](https://projectpattie.com/blog/my-status-page-broke-and-still-looked-perfect/)
 - [Pulling 30 lessons out of a Portuguese textbook](https://projectpattie.com/blog/pulling-30-lessons-out-of-an-epub/)
-- [One Dead Port-Forward Took Down My Whole Status API](https://projectpattie.com/blog/one-dead-port-forward-took-down-my-status-api/)
-- [My Status Page Needed 21 Numbers. Finding Them Took Four Detours.](https://projectpattie.com/blog/my-status-page-needed-21-numbers/)
 <!-- BLOG-POST-LIST:END -->
 
 
